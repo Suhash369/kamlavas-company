@@ -145,7 +145,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&q=80"
                   alt="Citrus Floor Cleaner"
                   className="w-24 h-24 sm:w-28 sm:h-28 object-cover rounded-2xl bg-slate-700"
+                  fetchPriority="high"
+                  decoding="async"
                 />
+
                 <div className="space-y-1">
                   <h3 className="font-extrabold text-white text-base">Kamlavas Citrus Floor Cleaner</h3>
                   <p className="text-xs text-slate-400">1 Liter • Marble & Tile Polish</p>

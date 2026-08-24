@@ -7,14 +7,42 @@
     <title>KAMLAVAS | A Cleaner Home, Made Effortless</title>
     <meta name="description" content="Shop premium, eco-friendly home care and household cleaning essentials at Kamlavas. Fast 30-60 min delivery, everyday low prices, floor cleaners, kitchen degreasers & dish care." />
     <meta name="theme-color" content="#059669" />
-    <!-- Google Fonts -->
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KAMLAVAS | A Cleaner Home, Made Effortless" />
+    <meta property="og:description" content="Discover everyday home-care essentials designed to keep your home fresh, clean and comfortable. Express 30-60 min delivery." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80" />
+
+    <!-- Google Fonts & Preconnect Hints -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "KAMLAVAS",
+        "url": "https://kamlavas.com",
+        "logo": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80",
+        "description": "Premium Quick-Commerce Home Care & Household Cleaning Essentials",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-1800-425-8899",
+          "contactType": "customer service",
+          "areaServed": "IN",
+          "availableLanguage": ["English", "Hindi", "Tamil"]
+        }
+      }
+    </script>
   </head>
   <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900 min-h-screen">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
+
 
