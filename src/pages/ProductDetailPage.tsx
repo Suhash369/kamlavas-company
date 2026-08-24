@@ -83,7 +83,11 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({ productSlu
               src={selectedImage}
               alt={product.name}
               className="w-full h-full object-cover"
+              onError={(e) => {
+                (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80';
+              }}
             />
+
             {product.badge && (
               <span className="absolute top-4 left-4 bg-slate-900 text-white font-extrabold text-xs px-3 py-1 rounded-full shadow-md">
                 {product.badge}

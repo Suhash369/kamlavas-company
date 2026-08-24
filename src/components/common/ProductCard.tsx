@@ -32,7 +32,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect }) =
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             loading="lazy"
             decoding="async"
-
+            onError={(e) => {
+              (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80';
+            }}
           />
 
           {/* Badges */}
